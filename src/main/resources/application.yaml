@@ -1,3 +1,15 @@
 spring:
   application:
     name: User-Service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/user
+    username: root
+    password: #Replace With Password
+    driver-class-name: com.mysql.jdbc.Driver
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
